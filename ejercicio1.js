@@ -17,6 +17,7 @@ const empleado = {
 
 //Manipulacion del objeto
 empleado.departamento = "Contabilidad";
+empleado.salario = empleado.salario + (empleado.salario *0.15)
 delete empleado.activo;
 
 //Salida de la información
